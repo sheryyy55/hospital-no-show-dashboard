@@ -1,0 +1,7 @@
+pandas
+matplotlib
+psycopg2-binary
+jupyter
+streamlit
+plotly
+python-dotenv
